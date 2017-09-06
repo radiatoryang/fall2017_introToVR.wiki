@@ -19,8 +19,7 @@ homework goes below here
 - translate the pseudo code below into a first person mouselook script
 - when you're done, post an in-game screenshot in the class Slack #general channel
 
-<pre><code>
-// put this script on your Main Camera
+<pre><code>// put this script on your Main Camera
 
 // declare this variable OUTSIDE of Update
 declare a "float" variable called "pitchRotation"
