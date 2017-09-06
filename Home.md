@@ -8,7 +8,7 @@ Class Slack: https://fall2017introtovr.slack.com
 homework goes below here
 ***
 
-# WEEK 1: intro to VR, due Jan 30
+# WEEK 1: intro to VR, due Sept 11
 - MAC USERS, MAKE SURE YOU INSTALL THE "WINDOWS" BUILD TARGET
 - sign-up to the class Slack (link at the top)
 
