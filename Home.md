@@ -14,9 +14,10 @@ homework goes below here
 
 ## build a non-VR first person 3D scene
 - be creative; what would be an interesting scene to witness?
-- the scene should have 100+ objects (hint: build a tree, then duplicate that tree (Ctrl+D / Cmd+D), etc.)
+- build a scene out of primitives (cube, sphere, cylinder, capsule, etc) should have 100+ objects (hint: build a tree, then duplicate that tree (Ctrl+D / Cmd+D), etc)
+- no default Unity colors! make your own skybox too... [video tutorial HERE](https://www.youtube.com/watch?v=QT-6u6NLaus)
 - translate the pseudo code below into a first person mouselook script
-- when you're done, post a screenshot in the Slack
+- when you're done, post an in-game screenshot in the class Slack #general channel
 
 <pre><code>
 // put this script on your Main Camera
