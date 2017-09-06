@@ -12,4 +12,30 @@ homework goes below here
 - MAC USERS, MAKE SURE YOU INSTALL THE "WINDOWS" BUILD TARGET
 - sign-up to the class Slack (link at the top)
 
-## build a large 3D scene about...
+## build a non-VR first person 3D scene
+- be creative; what would be an interesting scene to witness?
+- the scene should have 100+ objects (hint: build a tree, then duplicate that tree (Ctrl+D / Cmd+D), etc.)
+- translate the pseudo code below into a first person mouselook script
+- when you're done, post a screenshot in the Slack
+
+<pre><code>
+// put this script on your Main Camera
+
+// declare this variable OUTSIDE of Update
+declare a "float" variable called "pitchRotation"
+
+UPDATE:
+	// get mouse input
+	declare a "float" variable called "mouseX", set it equal to "Mouse X" input axis
+	declare a "float" variable called "mouseY", set it equal to "Mouse Y" input axis
+	
+	// horizontal mouse look
+	transform.rotate left/right with "mouseX"
+	
+	// calculate vertical mouse look
+	add "mouseY" to "pitchRotation"
+	clamp "pitchRotation" between -80f and 80f
+	
+	// apply vertical mouse look, and also unroll the camera
+	set this transform's euler angles: set X angle to "pitchRotation", set Y angle to itself, set Z angle to 0f
+</code></pre>
