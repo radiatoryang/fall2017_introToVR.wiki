@@ -12,7 +12,7 @@ homework goes below here
 - MAC USERS, MAKE SURE YOU INSTALL THE "WINDOWS" BUILD TARGET
 - sign-up to the class Slack (link at the top)
 
-## build a non-VR first person 3D scene
+## build a non-VR first person 3D scene prototype
 - be creative; what would be an interesting scene to witness?
 - build a scene out of primitives (cube, sphere, cylinder, capsule, etc) should have 100+ objects (hint: build a tree, then duplicate that tree (Ctrl+D / Cmd+D), etc)
 - no default Unity colors! make your own skybox too... [video tutorial HERE](https://www.youtube.com/watch?v=QT-6u6NLaus)
