@@ -14,12 +14,13 @@ homework goes below here
 - you can build a new scene, or add on top of your existing scene
 - try to add moving objects, use simple C# scripts maybe?
 - MAC USERS, MAKE SURE YOU INSTALL THE "WINDOWS STANDALONE" BUILD TARGET or else you cannot build out to VR
-- on Tuesday, we will do short playtest sessions of our scenes
+- on Monday, we will do short playtest sessions of our scenes
 
 ## WEEK 2, VR REQUIRED PLAYING
-- many of you haven't used a Vive, or any VR device before... **you MUST spend at least 1-2 hours in the Vive**
+- if you haven't used a Vive before, **spend at least 1-2 hours in the Vive**
 - after every hour, TAKE A BREAK! if you feel dizzy or uncomfortable, TAKE A BREAK! etc
 - to browse Steam inside VR, press the bottom button on the Vive controller
+- near Washington Square, VR machines are also available for you at the LaGuardia Co-Op
 
 #### 1. START WITH:
 - The Lab
