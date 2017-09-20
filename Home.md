@@ -8,6 +8,28 @@ Class Slack: https://fall2017introtovr.slack.com
 homework goes below here
 ***
 
+# WEEK 3: guided tour / roller coaster (goal: practice scripted VR locomotion)
+- you can: use same scene and add on to it? or make a new scene?
+- you must use Timeline to move the player around (refresher / tutorial: https://www.youtube.com/watch?v=xLNAvVg68pg)
+- you must use at least 2 triggers along the path (refresher / tutorial: https://unity3d.com/learn/tutorials/topics/physics/colliders-triggers)
+- it should last at least 1 minute, and ideally it loops around so you don't have to manually restart everything (remember: you can set "Wrap Mode" to "Loop" in your Playable Director component)
+- up to you: comfortable or nauseating?
+
+### VR comfort vs nauseating?
+- nauseating VR experiences do this:
+	- BAD: roll the camera view (tilt the horizon)
+	- BAD: rotate the player vehicle quickly
+	- BAD: rotate in different directions in rapid succession
+	- BAD: moving the player up and down, or side-to-side, relative to the way they're looking
+        - BAD: surprise the player with movement
+	
+- comfortable VR experiences do this:
+	- GOOD: telegraph / foreshadow any movement or rotation (build a track, which shows where you're going to go?)
+	- GOOD: move slowly, at constant speed, no acceleration or gradual speed-up / slowdown
+	- GOOD: always move "forward" (relative to player facing / vehicle facing)
+
+***
+
 # WEEK 2: simple VR standing scene, due Sept 18
 
 ## build (and/or port) your scene into VR
