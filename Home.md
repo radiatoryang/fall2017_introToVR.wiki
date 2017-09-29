@@ -3,6 +3,17 @@ Class Slack: https://fall2017introtovr.slack.com
 ***
 homework goes below here
 ***
+# WEEK 4: gaze interactions
+- prototype a VR scene that uses "gaze triggers"
+	- you can reuse your previous work if you want
+	- or you can build a new scene, if you want
+- you need at least *3 different gaze triggers* to interact with? for example:
+	- look at a door, and a scary clown pops out?
+	- look at a puppy, and it bounces / looks at you / woofs?
+	- look at a student, and they start crying
+- be ready to demo on Monday
+
+***
 
 # WEEK 3: guided tour / roller coaster (goal: practice scripted VR locomotion)
 - you can: use same scene and add on to it? or make a new scene?
