@@ -11,6 +11,7 @@ homework goes below here
 	- look at a door, and a scary clown pops out?
 	- look at a puppy, and it bounces / looks at you / woofs?
 	- look at a student, and they start crying
+- code from lecture is here: https://github.com/radiatoryang/fall2017_introToVR/tree/master/week04_raycastGaze/Assets/scripts
 - be ready to demo on Monday
 
 ***
