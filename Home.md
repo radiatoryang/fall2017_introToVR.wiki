@@ -3,6 +3,17 @@ Class Slack: https://fall2017introtovr.slack.com
 ***
 homework goes below here
 ***
+
+# WEEK 5: more complex gaze interactions
+- iterate on your VR scene (or build a new one, if you want) that uses more complex gaze interactions...
+        - let us gaze at more than one thing at a time?
+       -  use the RaycastHit.point of our gaze for something?
+- be ready to show your changes / progress in class!
+- no class next Monday (November 9), only class on Wednesday next week (intro to motion controllers)
+
+***
+***
+
 # WEEK 4: gaze interactions
 - prototype a VR scene that uses "gaze triggers"
 	- you can reuse your previous work if you want
