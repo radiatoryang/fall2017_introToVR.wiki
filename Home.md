@@ -4,6 +4,19 @@ Class Slack: https://fall2017introtovr.slack.com
 homework goes below here
 ***
 
+# WEEK 6: make a simple motion controller prototype
+
+NO CLASS ON MONDAY (10/16) - Robert is required to participate in a lecture series - sorry
+
+goal: make something SMALL that uses motion controllers, and be ready to demo it on Wednesday
+
+- if you just want motion controller position + rotation, [see NativeVRInput.cs](https://github.com/radiatoryang/fall2017_introToVR/blob/master/week06_introToControllers/Assets/scripts/NativeVRInput.cs)
+- if you want motion controller buttons + more complex stuff, then use the [CameraRig] prefab + download the SteamVR integration, see [SteamVRButtons.cs](https://github.com/radiatoryang/fall2017_introToVR/blob/master/week06_introToControllers/Assets/scripts/SteamVRButtons.cs)
+- if you want to use Valve's simplified built-in system, with non-VR fallback, then use the SteamVR/InteractionSystem/Core/Prefabs/Player.prefab + see [InteractionSystemInput.cs](https://github.com/radiatoryang/fall2017_introToVR/blob/master/week06_introToControllers/Assets/scripts/InteractionSystemInput.cs)
+
+***
+
+
 # WEEK 5: more complex gaze interactions
 - iterate on your VR scene (or build a new one, if you want) that uses more complex gaze interactions...
         - let us gaze at more than one thing at a time?
