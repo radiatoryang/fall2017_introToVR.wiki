@@ -14,6 +14,10 @@ goal: make something SMALL that uses motion controllers, and be ready to demo it
 - if you want motion controller buttons + more complex stuff, then use the [CameraRig] prefab + download the SteamVR integration, see [SteamVRButtons.cs](https://github.com/radiatoryang/fall2017_introToVR/blob/master/week06_introToControllers/Assets/scripts/SteamVRButtons.cs)
 - if you want to use Valve's simplified built-in system, with non-VR fallback, then use the SteamVR/InteractionSystem/Core/Prefabs/Player.prefab + see [InteractionSystemInput.cs](https://github.com/radiatoryang/fall2017_introToVR/blob/master/week06_introToControllers/Assets/scripts/InteractionSystemInput.cs)
 
+SUGGESTIONS:
+- add colliders / triggers to the controller objects?
+- don't try to do anything that requires 2 interchangeable controllers at the same time (e.g. a bow and arrow), it gets pretty complicated... it's maybe manageable if you have 1 controller permanently be a bow, and 1 controller permanently be the arrow, though
+
 ***
 
 
