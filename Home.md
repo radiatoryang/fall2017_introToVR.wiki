@@ -3,6 +3,12 @@ Class Slack: https://fall2017introtovr.slack.com
 ***
 homework goes below here
 ***
+# WEEK 7: make a more complex motion controller prototype
+
+goal: make more use of the controllers...
+- take the controller's rotation into account?
+- let us press buttons or pick up more objects? etc
+- code from class: [InteractionButton.cs](https://github.com/radiatoryang/fall2017_introToVR/blob/master/week07_moreControllers/Assets/scripts/InteractionButton.cs) and [MoreHandInput.cs](https://github.com/radiatoryang/fall2017_introToVR/blob/master/week07_moreControllers/Assets/scripts/MoreHandInput.cs)
 
 # WEEK 6: make a simple motion controller prototype
 
