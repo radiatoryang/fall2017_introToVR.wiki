@@ -1,8 +1,26 @@
 Class Slack: https://fall2017introtovr.slack.com
 
+## FINAL PROJECT REQUIREMENTS
+- must be school-appropriate
+- must use gaze interaction somehow
+- muse use motion controller interaction somehow
+- up to you whether to target Oculus + Vive (standing) or just Vive (room scale)
+
 ***
 homework goes below here
 ***
+# WEEK 8: start a final project (groups of 2-4)
+## 3 paragraph / 1 page design document:
+1. What is the project concept, and what will the player do in it? Why make that?
+2. How big / long is the game? How many levels, or how big is the game world? What are those levels?
+3. What challenges do you foresee in making this? What will you need help doing?
+## try to prototype something very basic for next week
+- what is the "core mechanic" of your experience? try to make that
+- what will be hard / difficult to do? try to do that
+
+***
+***
+
 # WEEK 7: make a more complex motion controller prototype
 
 goal: make more use of the controllers...
