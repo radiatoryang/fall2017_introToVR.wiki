@@ -10,6 +10,8 @@ Class Slack: https://fall2017introtovr.slack.com
 homework goes below here
 ***
 # WEEK 8: start a final project (groups of 2-4)
+## make a Slack channel for your project group
+and maybe invite me to it, so I can help you if you have problems?
 ## 3 paragraph / 1 page design document:
 1. What is the project concept, and what will the player do in it? Why make that?
 2. How big / long is the game? How many levels, or how big is the game world? What are those levels?
