@@ -9,6 +9,11 @@ Class Slack: https://fall2017introtovr.slack.com
 ***
 homework goes below here
 ***
+
+# WEEK 9: iterate on final project!
+- playable prototype, with all game systems working in some way
+- playtest on Monday with people outside of your group
+
 # WEEK 8: start a final project (groups of 2-4)
 ## make a Slack channel for your project group
 and maybe invite me to it, so I can help you if you have problems?
