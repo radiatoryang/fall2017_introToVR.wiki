@@ -12,7 +12,7 @@ homework goes below here
 # WEEK 10: prepare for playtest next week
 - your game won't feel playable, but it's still important that you test outside of your group next Monday (11/13)
 - aim to prototype the most important core features!
-- if you do not have Maya already installed on your computer, you can get a free 3 year student license to Maya here: https://www.autodesk.com/education/free-software/maya (just make an account + use your NYU e-mail?)... for class, I will be using Maya 2018
+- **FOR NEXT WEEK: INSTALL MAYA!**... if you do not have Maya already installed on your computer, you can get a free 3 year student license to Maya here: https://www.autodesk.com/education/free-software/maya (just make an account + use your NYU e-mail?)... for class, I will be using Maya 2018
 
 ***
 
