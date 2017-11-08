@@ -9,10 +9,18 @@ Class Slack: https://fall2017introtovr.slack.com
 ***
 homework goes below here
 ***
+# WEEK 10: prepare for playtest next week
+- your game won't feel playable, but it's still important that you test outside of your group next Monday (11/13)
+- aim to prototype the most important core features!
+- if you do not have Maya already installed on your computer, you can get a free 3 year student license to Maya here: https://www.autodesk.com/education/free-software/maya (just make an account + use your NYU e-mail?)... for class, I will be using Maya 2018
+
+***
 
 # WEEK 9: iterate on final project!
 - playable prototype, with all game systems working in some way
 - playtest on Monday with people outside of your group
+
+***
 
 # WEEK 8: start a final project (groups of 2-4)
 ## make a Slack channel for your project group
