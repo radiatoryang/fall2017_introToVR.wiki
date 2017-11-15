@@ -9,6 +9,13 @@ Class Slack: https://fall2017introtovr.slack.com
 ***
 homework goes below here
 ***
+# WEEK 11: keep iterating + start art-passing your prototype
+- continue iterating on main game functionality / interactions
+- replace placeholders for important items or NPCs with new art
+- assemble at least 2 moodboards of how the game should look: (a) comparable games with similar art styles, (b) reference images for the actual things you want in your game... (do this TOGETHER, don't just assign one person to do this)
+
+***
+
 # WEEK 10: prepare for playtest next week
 - your game won't feel playable, but it's still important that you test outside of your group next Monday (11/13)
 - aim to prototype the most important core features!
