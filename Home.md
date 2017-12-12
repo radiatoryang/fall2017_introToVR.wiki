@@ -17,7 +17,7 @@ homework goes below here
 - video documentation:
      - demo and play the game, for at least 5 minutes
      - record in OBS, with a webcam view (Video Device Capture) + an in-game view (use Window Capture or Display Capture)... borrow a webcam from Brendan Byrne http://nyugamecenter.info/staff
-     - someone should talk / narrate about what's happening in the game, give interesting commentary, ideally make jokes and be entertaining, etc
+     - someone should talk / narrate about what's happening in the game, give interesting commentary, ideally make jokes and be entertaining, etc. it's OK to write a script
      - upload somewhere (on Slack, to an unlisted YouTube, etc)
 - TO SUBMIT: POST FILES / DOCS / LINKS IN YOUR GROUP'S SLACK CHANNEL before 11:59 PM EST on Dec 18th
 
