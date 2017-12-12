@@ -9,6 +9,24 @@ Class Slack: https://fall2017introtovr.slack.com
 ***
 homework goes below here
 ***
+
+# FINAL PROJECT DELIVERABLE, due Monday, Dec 18 (no class; that's just when files are due)
+(group deliverable; 1 per group)
+- upload a Windows build somewhere (via Slack, via Dropbox or Google Drive or private FTP, just put it somewhere)
+- write 2 paragraphs: (a) description of the game, what are the mechanics and activities? (b) process of development, what design or coding problems did you encounter, and how did you attempt to solve it?
+- video documentation:
+     - demo and play the game, for at least 5 minutes
+     - record in OBS, with a webcam view (Video Device Capture) + an in-game view (use Window Capture or Display Capture)
+     - someone should talk / narrate about what's happening in the game, give interesting commentary, ideally make jokes and be entertaining, etc
+     - upload somewhere (on Slack, to an unlisted YouTube, etc)
+- TO SUBMIT: POST FILES / DOCS / LINKS IN YOUR GROUP'S SLACK CHANNEL before 11:59 PM EST on Dec 18th
+
+***
+
+# WEEKS 12-14: keep iterating!
+
+***
+
 # WEEK 11: keep iterating + start art-passing your prototype
 - continue iterating on main game functionality / interactions
 - replace placeholders for important items or NPCs with new art
