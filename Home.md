@@ -1,5 +1,3 @@
-Class Slack: https://fall2017introtovr.slack.com
-
 ## FINAL PROJECT REQUIREMENTS
 - must be school-appropriate
 - must use gaze interaction somehow
